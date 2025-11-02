@@ -25,6 +25,7 @@ function App() {
     setInpTxt(text)
     
     const words= text.split(" ")
+    
     const correctW= words.map((word)=>{
       const lowerCase=word.toLowerCase()
       return customDictionary[lowerCase]|| word;
@@ -49,7 +50,7 @@ function App() {
 
       {correctT&&(
         <p>
-          Did you mean:<strong>{correctT}</strong>?
+          Did you mean: <strong>{correctT}</strong>?
         </p>
       )}
       
